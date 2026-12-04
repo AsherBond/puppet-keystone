@@ -1,12 +1,9 @@
-Team and repository tags
-========================
+puppet-keystone
+===============
 
-[![Team and repository tags](https://governance.openstack.org/tc/badges/puppet-keystone.svg)](https://governance.openstack.org/tc/reference/tags/index.html)
+![Repository tags](https://governance.openstack.org/tc/badges/puppet-keystone.svg)
 
 <!-- Change things from this point on -->
-
-keystone
-========
 
 #### Table of Contents
 
